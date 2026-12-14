@@ -1,0 +1,17 @@
+# Dependencias de Composer
+/vendor/
+# Archivos de configuración con datos sensibles
+.env
+.env.local
+# Archivos de logs
+*.log
+# Archivos de sistema operativo
+.DS_Store
+Thumbs.db
+# Archivos de IDE
+.vscode/*
+!.vscode/settings.json
+!.vscode/launch.json
+.idea/
+# Archivos de Docker (opcional)
+# docker-compose.override.yml

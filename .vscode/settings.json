@@ -1,0 +1,12 @@
+{
+    "intelephense.environment.phpVersion": "8.4",
+    "editor.formatOnSave": true,
+    "[php]": {
+        "editor.defaultFormatter": "open-southeners.laravel-pint"
+    },
+    "files.associations": {
+        "*.php": "php"
+    },
+    "php.validate.enable": false,
+    "php.suggest.basic": false
+}

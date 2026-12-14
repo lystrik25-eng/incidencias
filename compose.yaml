@@ -1,0 +1,38 @@
+services:
+  apache:
+    build: .
+    container_name: incidencias_apache
+    ports:
+      - "8080:80"
+    volumes:
+      - ./public:/var/www/html
+    depends_on:
+      - mariadb
+    networks:
+      - incidencias_net
+  mariadb:
+    image: mariadb:11
+    container_name: incidencias_mariadb
+    environment:
+      MARIADB_ROOT_PASSWORD: root
+      MARIADB_DATABASE: incidencias
+      MARIADB_USER: laravel
+      MARIADB_PASSWORD: laravel
+    volumes:
+      - mariadb_data:/var/lib/mysql
+    networks:
+      - incidencias_net
+  adminer:
+    image: adminer
+    container_name: incidencias_adminer
+    ports:
+      - "8081:8080"
+    depends_on:
+      - mariadb
+    networks:
+      - incidencias_net
+volumes:
+  mariadb_data:
+networks:
+  incidencias_net:
+    driver: bridge
