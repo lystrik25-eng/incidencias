@@ -1,12 +1,8 @@
 <?php
-echo "Hola, mundo. PHP funciona.<br>";
-echo " línea 1 <br>";
-echo " línea 2 <br>";
-echo " línea 3 <br>";
-echo " línea 4 <br>";
-echo " línea 5 <br>";
-echo " línea 6 <br>";
-echo " línea 7<br>";
-echo " línea 8<br>";
-echo " línea 9<br>";
-echo " línea 10<br>";
+declare(strict_types=1);
+$nombre = "Alumn@";
+$curso = "IFCT092PO";
+echo "<h1>Hola, " . $nombre . "</h1>";
+echo "<p>Bienvenido al curso " . $curso . ".</p>";
+echo "<p>Fecha y hora actual: " . date("Y-m-d H:i:s") . "</p>";
+echo "<p>Versión de PHP: " . PHP_VERSION . "</p>";

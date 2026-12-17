@@ -8,5 +8,6 @@
         "*.php": "php"
     },
     "php.validate.enable": false,
-    "php.suggest.basic": false
+    "php.suggest.basic": false,
+    "php.debug.executablePath": "${workspaceFolder}/php-docker.bat"
 }
